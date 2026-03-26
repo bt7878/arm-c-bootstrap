@@ -1,0 +1,23 @@
+# CMake build directories
+/cmake-build-*/
+/build/
+
+# IDE files
+/.idea/
+
+# Compiled object files
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+
+# Linker output
+*.out
+
+# Editor backups and temporary files
+*~
+*.swp
+*.swo
+.DS_Store
